@@ -4,6 +4,7 @@ from alembic import context
 from geoalchemy2 import alembic_helpers
 
 from sankofapower.db import DATABASE_URL, Base, engine
+import sankofapower.models  # noqa: F401  (registers the models on Base.metadata)
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
